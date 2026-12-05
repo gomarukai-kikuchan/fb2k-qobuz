@@ -3,7 +3,7 @@
 Streams music from [Qobuz](https://www.qobuz.com/) directly inside foobar2000.
 
 ## Features
-
+　
 - **Search** tracks and albums by artist, title, or album name via **View → Qobuz → Search…**
 - **Playlist integration** — search results can be added to a new playlist or played immediately
 - **Full metadata** — title, artist, album, track/disc number, year, genre, ISRC, and more
