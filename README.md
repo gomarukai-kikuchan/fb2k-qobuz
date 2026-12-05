@@ -21,7 +21,7 @@ Streams music from [Qobuz](https://www.qobuz.com/) directly inside foobar2000.
 - foobar2000 1.6 or later (32-bit or 64-bit build)
 - A Qobuz account — Studio or Sublime subscription required for lossless / hi-res
 
-## Configuration
+##　 Configuration
 
 Open **File → Preferences → Tools → Qobuz**.
 
