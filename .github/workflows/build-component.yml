@@ -70,6 +70,7 @@ jobs:
         run: |
           if [ ! -d .deps/xwin/crt/lib/x86_64 ] || [ ! -d .deps/xwin/crt/lib/x86 ]; then
             xwin --accept-license \
+              --sdk-version 10.0.22621 \
               --arch x86 --arch x86_64 \
               --cache-dir .deps/xwin-cache \
               splat --output .deps/xwin
